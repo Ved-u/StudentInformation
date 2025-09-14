@@ -1,0 +1,27 @@
+#popup_container {
+	BORDER-RIGHT: #86a3c4 1px solid; BORDER-TOP: #86a3c4 1px solid; FONT-SIZE: 12px; BACKGROUND: #cddff1; BORDER-LEFT: #86a3c4 1px solid; COLOR: #000; BORDER-BOTTOM: #86a3c4 1px solid; FONT-FAMILY: Arial, sans-serif; min-width: 300px; max-width: 600px; moz-border-radius: 5px; webkit-border-radius: 5px; border-radius: 5px
+}
+#popup_title {
+	PADDING-RIGHT: 0em; PADDING-LEFT: 0em; FONT-SIZE: 12px; BACKGROUND: url(../img/msg_bg.jpg) #ccc repeat-x 50% top; PADDING-BOTTOM: 0em; MARGIN: 0em; CURSOR: default; COLOR: #003366; LINE-HEIGHT: 1.9em; PADDING-TOP: 0em; TEXT-ALIGN: center
+}
+#popup_content {
+	PADDING-RIGHT: 1.75em; PADDING-LEFT: 1.75em; BACKGROUND: url(../img/info.gif) no-repeat 20px 3px; PADDING-BOTTOM: 1em; MARGIN: 0em; PADDING-TOP: 1em
+}
+.alert#popup_content {
+	BACKGROUND-IMAGE: url(../img/info.gif)
+}
+.confirm#popup_content {
+	BACKGROUND-IMAGE: url(../img/important.gif)
+}
+.prompt#popup_content {
+	BACKGROUND-IMAGE: url(../img/help.gif)
+}
+#popup_message {
+	PADDING-LEFT: 48px
+}
+#popup_panel {
+	MARGIN: 1em 0em 0em 1em; TEXT-ALIGN: center
+}
+#popup_prompt {
+	MARGIN: 0.5em 0em
+}
